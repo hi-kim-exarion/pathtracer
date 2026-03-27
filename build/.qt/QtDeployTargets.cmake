@@ -1,0 +1,8 @@
+set(__QT_DEPLOY_TARGET_glm_FILE /Users/hi.kimexarion.ai/kimhanil/test/pathtracer/build/_deps/glm-build/glm/libglm.a)
+set(__QT_DEPLOY_TARGET_glm_TYPE STATIC_LIBRARY)
+set(__QT_DEPLOY_TARGET_pathtracer_core_FILE /Users/hi.kimexarion.ai/kimhanil/test/pathtracer/build/libpathtracer_core.a)
+set(__QT_DEPLOY_TARGET_pathtracer_core_TYPE STATIC_LIBRARY)
+set(__QT_DEPLOY_TARGET_pathtracer_FILE /Users/hi.kimexarion.ai/kimhanil/test/pathtracer/build/bin/pathtracer)
+set(__QT_DEPLOY_TARGET_pathtracer_TYPE EXECUTABLE)
+set(__QT_DEPLOY_TARGET_pathtracer_gui_FILE /Users/hi.kimexarion.ai/kimhanil/test/pathtracer/build/bin/pathtracer_gui)
+set(__QT_DEPLOY_TARGET_pathtracer_gui_TYPE EXECUTABLE)

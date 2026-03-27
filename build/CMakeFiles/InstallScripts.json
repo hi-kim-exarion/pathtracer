@@ -1,0 +1,10 @@
+{
+	"InstallScripts" : 
+	[
+		"/Users/hi.kimexarion.ai/kimhanil/test/pathtracer/build/cmake_install.cmake",
+		"/Users/hi.kimexarion.ai/kimhanil/test/pathtracer/build/_deps/glm-build/cmake_install.cmake",
+		"/Users/hi.kimexarion.ai/kimhanil/test/pathtracer/build/_deps/glm-build/glm/cmake_install.cmake",
+		"/Users/hi.kimexarion.ai/kimhanil/test/pathtracer/build/_deps/dr_libs-build/cmake_install.cmake"
+	],
+	"Parallel" : false
+}

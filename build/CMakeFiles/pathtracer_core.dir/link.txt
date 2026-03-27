@@ -1,0 +1,2 @@
+/usr/bin/ar qc libpathtracer_core.a CMakeFiles/pathtracer_core.dir/pathtracer_core_autogen/mocs_compilation.cpp.o CMakeFiles/pathtracer_core.dir/src/core/room.cpp.o CMakeFiles/pathtracer_core.dir/src/core/tracer.cpp.o CMakeFiles/pathtracer_core.dir/src/core/ir_generator.cpp.o
+/usr/bin/ranlib libpathtracer_core.a

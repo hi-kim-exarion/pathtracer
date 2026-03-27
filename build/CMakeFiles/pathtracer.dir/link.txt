@@ -1,0 +1,1 @@
+/usr/bin/c++  -arch arm64 -Wl,-search_paths_first -Wl,-headerpad_max_install_names CMakeFiles/pathtracer.dir/pathtracer_autogen/mocs_compilation.cpp.o CMakeFiles/pathtracer.dir/src/cli/main.cpp.o -o bin/pathtracer  libpathtracer_core.a _deps/glm-build/glm/libglm.a
